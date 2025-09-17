@@ -6,8 +6,6 @@
 
 The project was developed and maintained by **Amir Mahdi Asadi**, showcasing modern Python, FastAPI, and AI integration practices.
 
----
-
 ## Features
 
 * **AI Chat Endpoint**: Handles user queries through `/chat/completions` with AI-powered conversation.
@@ -15,8 +13,6 @@ The project was developed and maintained by **Amir Mahdi Asadi**, showcasing mod
 * **Available Slots**: Fetch real-time available slots for different dental services.
 * **Streaming Responses**: Server-Sent Events (SSE) provide real-time output for a smoother user experience.
 * **Extensible Architecture**: Easy to add new tools, services, and assistant behaviors.
-
----
 
 ## Architecture
 
@@ -42,8 +38,6 @@ project-root/
 ```
 
 The modular architecture was designed and implemented by **AmirMahdi Asadi**, enabling a clean separation between endpoints, AI logic, and business services.
-
----
 
 ## Setup & Installation
 
@@ -116,8 +110,6 @@ curl -X POST "http://127.0.0.1:8000/chat/completions" \
 
 > SSE-compatible clients required for real-time streaming output.
 
----
-
 ## Development Notes
 
 * **Async MongoDB (Motor)** ensures high concurrency.
@@ -125,8 +117,6 @@ curl -X POST "http://127.0.0.1:8000/chat/completions" \
 * `clinic_info.txt` provides AI context for natural responses.
 * Tool handling, chat logic, and endpoints are **cleanly separated** for maintainability.
 * Example: Tool calls like `check_user_appointments` or `get_available_slots` are dispatched through `tool_handler.py` by **Amir Mahdi Asadi**.
-
----
 
 ## Goals
 
