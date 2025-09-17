@@ -50,7 +50,7 @@ The modular architecture was designed and implemented by **AmirMahdi Asadi**, en
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/voice-agent-project.git
+git clone https://github.com/amagpco/vapi-fastapi-ai-voice-agent
 cd voice-agent-project
 ```
 
